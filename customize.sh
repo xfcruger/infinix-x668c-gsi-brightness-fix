@@ -3,10 +3,6 @@
 SKIPUNZIP=1
 MIN_MAGISK=26400
 
-if [ "$BOOTMODE" != true ]; then
-  abort "! Please install this module in the Magisk app, not in recovery"
-fi
-
 if [ -z "$MAGISK_VER_CODE" ] || [ "$MAGISK_VER_CODE" -lt "$MIN_MAGISK" ]; then
   abort "! Requires Magisk 26.4+ (current: ${MAGISK_VER:-unknown})"
 fi
