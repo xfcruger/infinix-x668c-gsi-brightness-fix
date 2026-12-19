@@ -39,8 +39,3 @@ Expected output:
 ```text
 4095
 ```
-
-## Credits
-
-* **Author:** [xfcruger](https://github.com)
-* **Based on:** 4PDA Infinix Hot 12 Pro community GSI workaround
