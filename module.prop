@@ -1,0 +1,6 @@
+id=infinix_x668c_gsi_brightness_fix
+name=Infinix Hot 12 Pro (x668c) GSI Brightness Fix
+version=v1.0
+versionCode=280001
+author=xfcruger
+description=Fix brightness on Infinix Hot 12 Pro for GSI (Pixel Experience 12). For Magisk 26.4+.
