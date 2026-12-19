@@ -16,7 +16,7 @@ This eliminates the need to manually run `setprop` through a root shell after ev
 
 * **Device:** Infinix Hot 12 Pro (`X668C` / Unisoc T616)
 * **ROM:** Android 12+ GSI
-* **Root:** Magisk **26.4+** (tested and working on Magisk 28 / 29)
+* **Root:** Magisk **26.4+** (tested and working on Magisk 28.1)
 
 ## Installation
 
@@ -24,8 +24,6 @@ This eliminates the need to manually run `setprop` through a root shell after ev
 2. Open the **Magisk** app -> go to **Modules** -> tap **Install from storage**.
 3. Select the downloaded `.zip` archive.
 4. **Reboot** your device.
-
-> **Note:** Installation via custom recovery (TWRP) is intentionally blocked in `customize.sh`. Flash through the Magisk app only.
 
 ## Verification
 
