@@ -37,3 +37,7 @@ Expected output:
 ```text
 4095
 ```
+
+## License
+
+Distributed under the [MIT License](LICENSE). See `LICENSE` for more information.
